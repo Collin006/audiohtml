@@ -1,0 +1,22 @@
+﻿audioflux.type.WaveletDiscreteType
+==================================
+
+.. currentmodule:: audioflux.type
+
+.. autoclass:: WaveletDiscreteType
+
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+   
+      ~WaveletDiscreteType.HAAR
+      ~WaveletDiscreteType.DB
+      ~WaveletDiscreteType.SYM
+      ~WaveletDiscreteType.COIF
+      ~WaveletDiscreteType.FK
+      ~WaveletDiscreteType.BIOR
+      ~WaveletDiscreteType.DMEY
+   
+   

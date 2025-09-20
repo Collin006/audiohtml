@@ -1,0 +1,10 @@
+﻿audioflux.WaveWriter
+====================
+
+.. currentmodule:: audioflux
+
+.. autoclass:: WaveWriter
+
+   
+   
+   

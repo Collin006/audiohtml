@@ -1,0 +1,6 @@
+﻿audioflux.display.fill\_wave
+============================
+
+.. currentmodule:: audioflux.display
+
+.. autofunction:: fill_wave

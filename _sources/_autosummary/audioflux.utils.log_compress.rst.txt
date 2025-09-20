@@ -1,0 +1,6 @@
+﻿audioflux.utils.log\_compress
+=============================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: log_compress

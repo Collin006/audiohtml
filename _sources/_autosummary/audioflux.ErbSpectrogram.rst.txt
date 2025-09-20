@@ -1,0 +1,10 @@
+﻿audioflux.ErbSpectrogram
+========================
+
+.. currentmodule:: audioflux
+
+.. autoclass:: ErbSpectrogram
+
+   
+   
+   

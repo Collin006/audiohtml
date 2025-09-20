@@ -1,0 +1,6 @@
+﻿audioflux.write
+===============
+
+.. currentmodule:: audioflux
+
+.. autofunction:: write

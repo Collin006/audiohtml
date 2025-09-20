@@ -1,0 +1,29 @@
+﻿audioflux.type.WindowType
+=========================
+
+.. currentmodule:: audioflux.type
+
+.. autoclass:: WindowType
+
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+   
+      ~WindowType.RECT
+      ~WindowType.HANN
+      ~WindowType.HAMM
+      ~WindowType.BLACKMAN
+      ~WindowType.KAISER
+      ~WindowType.BARTLETT
+      ~WindowType.TRIANG
+      ~WindowType.FLATTOP
+      ~WindowType.GAUSS
+      ~WindowType.BLACKMAN_HARRIS
+      ~WindowType.BLACKMAN_NUTTALL
+      ~WindowType.BARTLETT_HANN
+      ~WindowType.BOHMAN
+      ~WindowType.TUKEY
+   
+   

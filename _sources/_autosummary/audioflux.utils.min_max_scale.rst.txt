@@ -1,0 +1,6 @@
+﻿audioflux.utils.min\_max\_scale
+===============================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: min_max_scale

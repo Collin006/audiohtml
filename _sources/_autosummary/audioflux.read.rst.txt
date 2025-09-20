@@ -1,0 +1,6 @@
+﻿audioflux.read
+==============
+
+.. currentmodule:: audioflux
+
+.. autofunction:: read

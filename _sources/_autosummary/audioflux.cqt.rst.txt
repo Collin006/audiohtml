@@ -1,0 +1,15 @@
+﻿audioflux.cqt
+=============
+
+.. automodule:: audioflux.cqt
+
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+   
+      CQT
+      CQTBase
+      OpaqueCQT
+      SimpleCQT
+   

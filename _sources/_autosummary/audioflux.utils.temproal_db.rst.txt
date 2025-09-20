@@ -1,0 +1,6 @@
+﻿audioflux.utils.temproal\_db
+============================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: temproal_db

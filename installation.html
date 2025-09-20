@@ -1,0 +1,307 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Installation &mdash; AudioFlux 0.1.9 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=8f6ebb9f" />
+
+  
+    <link rel="shortcut icon" href="_static/icon.png"/>
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=8618f531"></script>
+      <script src="_static/doctools.js?v=9bcbadda"></script>
+      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/js/custom.js?v=f80aa797"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Quick Start" href="quickStart/quickStart.html" />
+    <link rel="prev" title="Overview" href="overview.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            AudioFlux
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">User Guide</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="overview.html">Overview</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Installation</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#python-package-install">Python Package Install</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#using-pypi">Using PyPI</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#using-conda">Using conda</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#building-for-mobile">Building for mobile</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#ios-build">iOS build</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#android-build">Android build</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#building-from-source">Building from source</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#linux-build">Linux build</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#macos-build">macOS build</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#windows-build">Windows build</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="quickStart/quickStart.html">Quick Start</a></li>
+<li class="toctree-l1"><a class="reference internal" href="comparison.html">Comparison</a></li>
+<li class="toctree-l1"><a class="reference internal" href="benchmark.html">Benchmark</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Functionality</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="spectrogram.html">Spectrogram</a></li>
+<li class="toctree-l1"><a class="reference internal" href="transforms/transforms.html">Transform</a></li>
+<li class="toctree-l1"><a class="reference internal" href="feature/feature.html">Feature</a></li>
+<li class="toctree-l1"><a class="reference internal" href="mir/mir.html">MIR</a></li>
+<li class="toctree-l1"><a class="reference internal" href="type.html">Type</a></li>
+<li class="toctree-l1"><a class="reference internal" href="display.html">Display</a></li>
+<li class="toctree-l1"><a class="reference internal" href="utils.html">Utilities</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="changelog.html">ChangeLog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="genindex.html">Index</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">AudioFlux</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Installation</li>
+      <li class="wy-breadcrumbs-aside">
+              <a href="https://github.com//libAudioFlux/audioflux/blob/master/docs/installation.rst" class="fa fa-github"> Edit on GitHub</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="installation">
+<h1>Installation<a class="headerlink" href="#installation" title="Link to this heading"></a></h1>
+<p>The library is cross-platform and currently supports Linux, macOS, Windows, iOS and Android systems.</p>
+<section id="python-package-install">
+<h2>Python Package Install<a class="headerlink" href="#python-package-install" title="Link to this heading"></a></h2>
+<p>To install the <code class="docutils literal notranslate"><span class="pre">audioFlux</span></code> package, you must have Python 3.6 or newer</p>
+<p>We recommend installing using the released python package:</p>
+<section id="using-pypi">
+<h3>Using PyPI<a class="headerlink" href="#using-pypi" title="Link to this heading"></a></h3>
+<blockquote>
+<div><div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ pip install audioflux
+</pre></div>
+</div>
+</div></blockquote>
+</section>
+<section id="using-conda">
+<h3>Using conda<a class="headerlink" href="#using-conda" title="Link to this heading"></a></h3>
+<blockquote>
+<div><div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ conda install -c tanky25 -c conda-forge audioflux
+</pre></div>
+</div>
+</div></blockquote>
+</section>
+</section>
+<section id="building-for-mobile">
+<h2>Building for mobile<a class="headerlink" href="#building-for-mobile" title="Link to this heading"></a></h2>
+<section id="ios-build">
+<h3>iOS build<a class="headerlink" href="#ios-build" title="Link to this heading"></a></h3>
+<p>To compile iOS on a Mac, Xcode Command Line Tools must exist in the system:</p>
+<ul>
+<li><p>Install the full Xcode package</p></li>
+<li><p>Install Xcode Command Line Tools when triggered by a command or run xcode-select command:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ xcode-select --install
+</pre></div>
+</div>
+</li>
+</ul>
+<p>Enter the <code class="docutils literal notranslate"><span class="pre">audioFlux</span></code> project <code class="docutils literal notranslate"><span class="pre">scripts</span></code> directory and switch to the current directory, run the following script to build and compile:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ ./build_iOS.sh
+</pre></div>
+</div>
+<p>Build and compile successfully, the project build compilation results are in the <code class="docutils literal notranslate"><span class="pre">build</span></code> folder</p>
+</section>
+<section id="android-build">
+<h3>Android build<a class="headerlink" href="#android-build" title="Link to this heading"></a></h3>
+<p>The current system development environment needs to be installed <a class="reference external" href="https://developer.android.com/ndk">android NDK</a>, ndk version&gt;=16,after installation, set the environment variable ndk path.</p>
+<p>For example, ndk installation path is <code class="docutils literal notranslate"><span class="pre">~/Android/android-ndk-r16b</span></code>:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ export NDK_ROOT=~/Android/android-ndk-r16b
+$ export PATH=$NDK_ROOT:$PATH
+</pre></div>
+</div>
+<p>Android <code class="docutils literal notranslate"><span class="pre">audioFlux</span></code> build uses <a class="reference external" href="https://www.fftw.org/">fftw</a> library to accelerate performance, compile the single-floating point version for android platform. fftw lib successful compilation, copy to  <code class="docutils literal notranslate"><span class="pre">audioFlux</span></code> project <code class="docutils literal notranslate"><span class="pre">scripts/android/fftw3</span></code> directory.</p>
+<p>Enter the <code class="docutils literal notranslate"><span class="pre">audioFlux</span></code> project <code class="docutils literal notranslate"><span class="pre">scripts</span></code> directory and switch to the current directory, run the following script to build and compile:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ ./build_android.sh
+</pre></div>
+</div>
+<p>Build and compile successfully, the project build compilation results are in the <code class="docutils literal notranslate"><span class="pre">build</span></code> folder</p>
+</section>
+</section>
+<section id="building-from-source">
+<h2>Building from source<a class="headerlink" href="#building-from-source" title="Link to this heading"></a></h2>
+<section id="linux-build">
+<h3>Linux build<a class="headerlink" href="#linux-build" title="Link to this heading"></a></h3>
+<ol class="arabic">
+<li><p>Install compilation dependencies:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span># For Ubuntu:
+$ sudo apt install cmake clang
+
+# For CentOS:
+$ sudo yum install -y cmake clang
+</pre></div>
+</div>
+</li>
+<li><p>Installing <strong>MKL</strong> lib dependencies on Linux (Optional, Recommended installation)</p>
+<p>You can
+use <a class="reference external" href="https://www.intel.com/content/www/us/en/developer/tools/oneapi/onemkl-download.html?operatingsystem=linux">this installation document</a>
+to install MKL</p>
+<p>After installation, you need to set the environment variable <cite>MKL_INCLUDE_PATH</cite> and <cite>MKL_LIB_PATH</cite> for MKL.</p>
+<p>For example:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ export MKL_INCLUDE_PATH=/opt/intel/oneapi/mkl/latest/include
+$ export MKL_LIB_PATH=/opt/intel/oneapi/mkl/latest/lib/intel64
+</pre></div>
+</div>
+</li>
+<li><p>Python setup:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ python setup.py build
+$ python setup.py install
+</pre></div>
+</div>
+</li>
+</ol>
+</section>
+<section id="macos-build">
+<h3>macOS build<a class="headerlink" href="#macos-build" title="Link to this heading"></a></h3>
+<ol class="arabic">
+<li><p>Installing dependencies on macOS</p>
+<blockquote>
+<div><ul>
+<li><p>Install Command Line Tools for Xcode. Even if you install Xcode from the app store you must configure command-line
+compilation by running:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ xcode-select --install
+</pre></div>
+</div>
+</li>
+<li><p>Install <strong>llvm</strong>:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ brew install llvm
+
+$ # After installation, you need to set the environment variable C_COMPILER_PATH and CXX_COMPILER_PATH for MKL. For example:
+$ export C_COMPILER_PATH=/usr/local/opt/llvm/bin/clang
+$ export CXX_COMPILER_PATH=/usr/local/opt/llvm/bin/clang++
+</pre></div>
+</div>
+</li>
+</ul>
+</div></blockquote>
+</li>
+<li><p>Python setup:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ python setup.py build
+$ python setup.py install
+</pre></div>
+</div>
+</li>
+</ol>
+</section>
+<section id="windows-build">
+<h3>Windows build<a class="headerlink" href="#windows-build" title="Link to this heading"></a></h3>
+<p>Building from source code is currently not supported on Windows; it is recommended to use pip installation.</p>
+<p>If you need to build from source, The easiest way to build audioFlux is by cross-compilation on Linux/macOS using MinGW.:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ python setup.py build_py_win
+$ python setup.py install
+</pre></div>
+</div>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="overview.html" class="btn btn-neutral float-left" title="Overview" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="quickStart/quickStart.html" class="btn btn-neutral float-right" title="Quick Start" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023, AudioFluxLib.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  
+<script>
+  DOCUMENTATION_OPTIONS.switcher_version_json_url = 'https://audioflux.top/_static/versions.json';
+</script>
+
+  <div class="rst-versions" data-toggle="rst-versions" role="note" aria-label="Versions">
+    <span class="rst-current-version" data-toggle="rst-current-version">
+      <span class="fa fa-book"> Read the Docs</span>
+    </span>
+    <div class="rst-other-versions">
+      <dl id="rst-version-dl">
+        <dt>Versions</dt>
+      </dl>
+    </div>
+  </div>
+<script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+    <!-- Theme Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PJ9LYQR6FG"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-PJ9LYQR6FG', {
+          'anonymize_ip': true,
+      });
+    </script> 
+
+</body>
+</html>

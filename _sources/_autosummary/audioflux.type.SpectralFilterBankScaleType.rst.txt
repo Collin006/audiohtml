@@ -1,0 +1,22 @@
+﻿audioflux.type.SpectralFilterBankScaleType
+==========================================
+
+.. currentmodule:: audioflux.type
+
+.. autoclass:: SpectralFilterBankScaleType
+
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+   
+      ~SpectralFilterBankScaleType.LINEAR
+      ~SpectralFilterBankScaleType.LINSPACE
+      ~SpectralFilterBankScaleType.MEL
+      ~SpectralFilterBankScaleType.BARK
+      ~SpectralFilterBankScaleType.ERB
+      ~SpectralFilterBankScaleType.OCTAVE
+      ~SpectralFilterBankScaleType.LOG
+   
+   

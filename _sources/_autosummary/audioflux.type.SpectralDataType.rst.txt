@@ -1,0 +1,17 @@
+﻿audioflux.type.SpectralDataType
+===============================
+
+.. currentmodule:: audioflux.type
+
+.. autoclass:: SpectralDataType
+
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+   
+      ~SpectralDataType.POWER
+      ~SpectralDataType.MAG
+   
+   

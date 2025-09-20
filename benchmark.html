@@ -1,0 +1,515 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Benchmark &mdash; AudioFlux 0.1.9 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=8f6ebb9f" />
+
+  
+    <link rel="shortcut icon" href="_static/icon.png"/>
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=8618f531"></script>
+      <script src="_static/doctools.js?v=9bcbadda"></script>
+      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/js/custom.js?v=f80aa797"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Spectrogram" href="spectrogram.html" />
+    <link rel="prev" title="Comparison" href="comparison.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            AudioFlux
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">User Guide</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="overview.html">Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="quickStart/quickStart.html">Quick Start</a></li>
+<li class="toctree-l1"><a class="reference internal" href="comparison.html">Comparison</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Benchmark</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#base-benchmark">Base benchmark</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#linux-amd">Linux - AMD</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#linux-intel">Linux - Intel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#macos-intel">macOS - Intel</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#macos-m1">macOS - M1</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#benchmark-script">Benchmark Script</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#other-test">Other Test</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#server-performance">Server performance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#mobile-performance">Mobile performance</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Functionality</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="spectrogram.html">Spectrogram</a></li>
+<li class="toctree-l1"><a class="reference internal" href="transforms/transforms.html">Transform</a></li>
+<li class="toctree-l1"><a class="reference internal" href="feature/feature.html">Feature</a></li>
+<li class="toctree-l1"><a class="reference internal" href="mir/mir.html">MIR</a></li>
+<li class="toctree-l1"><a class="reference internal" href="type.html">Type</a></li>
+<li class="toctree-l1"><a class="reference internal" href="display.html">Display</a></li>
+<li class="toctree-l1"><a class="reference internal" href="utils.html">Utilities</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="changelog.html">ChangeLog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="genindex.html">Index</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">AudioFlux</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Benchmark</li>
+      <li class="wy-breadcrumbs-aside">
+              <a href="https://github.com//libAudioFlux/audioflux/blob/master/docs/benchmark.rst" class="fa fa-github"> Edit on GitHub</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="benchmark">
+<h1>Benchmark<a class="headerlink" href="#benchmark" title="Link to this heading"></a></h1>
+<section id="base-benchmark">
+<h2>Base benchmark<a class="headerlink" href="#base-benchmark" title="Link to this heading"></a></h2>
+<p>The time required to calculate the mel-spectrogram for 1000 samples according to a TimeStep of 1/5/10/100/500/1000/2000/3000.
+Where fft_len=2048, slide_len=512, sampling_rate=32000.</p>
+<section id="linux-amd">
+<h3>Linux - AMD<a class="headerlink" href="#linux-amd" title="Link to this heading"></a></h3>
+<blockquote>
+<div><ul class="simple">
+<li><p>OS: Ubuntu 20.04.4 LTS</p></li>
+<li><p>CPU: AMD Ryzen Threadripper 3970X 32-Core Processor</p></li>
+</ul>
+</div></blockquote>
+<img alt="_images/linux_amd_1.png" src="_images/linux_amd_1.png" />
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>TimeStep</p></th>
+<th class="head"><p>audioflux</p></th>
+<th class="head"><p>torchaudio</p></th>
+<th class="head"><p>librosa</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>0.04294s</p></td>
+<td><p>0.07707s</p></td>
+<td><p>2.41958s</p></td>
+</tr>
+<tr class="row-odd"><td><p>5</p></td>
+<td><p>0.14878s</p></td>
+<td><p>1.05589s</p></td>
+<td><p>3.52610s</p></td>
+</tr>
+<tr class="row-even"><td><p>10</p></td>
+<td><p>0.18374s</p></td>
+<td><p>0.83975s</p></td>
+<td><p>3.46499s</p></td>
+</tr>
+<tr class="row-odd"><td><p>100</p></td>
+<td><p>0.67030s</p></td>
+<td><p>0.61876s</p></td>
+<td><p>6.63217s</p></td>
+</tr>
+<tr class="row-even"><td><p>500</p></td>
+<td><p>0.94893s</p></td>
+<td><p>1.29189s</p></td>
+<td><p>16.45968s</p></td>
+</tr>
+<tr class="row-odd"><td><p>1000</p></td>
+<td><p>1.43854s</p></td>
+<td><p>2.23126s</p></td>
+<td><p>27.78358s</p></td>
+</tr>
+<tr class="row-even"><td><p>2000</p></td>
+<td><p>3.08714s</p></td>
+<td><p>4.10869s</p></td>
+<td><p>45.12714s</p></td>
+</tr>
+<tr class="row-odd"><td><p>3000</p></td>
+<td><p>4.90343s</p></td>
+<td><p>5.86299s</p></td>
+<td><p>51.62876s</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="linux-intel">
+<h3>Linux - Intel<a class="headerlink" href="#linux-intel" title="Link to this heading"></a></h3>
+<blockquote>
+<div><ul class="simple">
+<li><p>OS: Ubuntu 20.04.4 LTS</p></li>
+<li><p>CPU: Intel(R) Core(TM) i7-6850K CPU &#64; 3.60GHz</p></li>
+</ul>
+</div></blockquote>
+<img alt="_images/linux_intel_1.png" src="_images/linux_intel_1.png" />
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>TimeStep</p></th>
+<th class="head"><p>audioflux</p></th>
+<th class="head"><p>torchaudio</p></th>
+<th class="head"><p>librosa</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>0.08106s</p></td>
+<td><p>0.11043s</p></td>
+<td><p>5.51295s</p></td>
+</tr>
+<tr class="row-odd"><td><p>5</p></td>
+<td><p>0.11654s</p></td>
+<td><p>0.16005s</p></td>
+<td><p>5.77631s</p></td>
+</tr>
+<tr class="row-even"><td><p>10</p></td>
+<td><p>0.29173s</p></td>
+<td><p>0.15352s</p></td>
+<td><p>6.13656s</p></td>
+</tr>
+<tr class="row-odd"><td><p>100</p></td>
+<td><p>1.18150s</p></td>
+<td><p>0.39958s</p></td>
+<td><p>10.61641s</p></td>
+</tr>
+<tr class="row-even"><td><p>500</p></td>
+<td><p>2.23883s</p></td>
+<td><p>1.58323s</p></td>
+<td><p>28.99823s</p></td>
+</tr>
+<tr class="row-odd"><td><p>1000</p></td>
+<td><p>4.42723s</p></td>
+<td><p>3.98896s</p></td>
+<td><p>51.97518s</p></td>
+</tr>
+<tr class="row-even"><td><p>2000</p></td>
+<td><p>8.73121s</p></td>
+<td><p>8.28444s</p></td>
+<td><p>61.13923s</p></td>
+</tr>
+<tr class="row-odd"><td><p>3000</p></td>
+<td><p>13.07378s</p></td>
+<td><p>12.14323s</p></td>
+<td><p>70.06395s</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="macos-intel">
+<h3>macOS - Intel<a class="headerlink" href="#macos-intel" title="Link to this heading"></a></h3>
+<blockquote>
+<div><ul class="simple">
+<li><p>OS: 12.6.1 (21G217)</p></li>
+<li><p>CPU: 3.8GHz 8‑core 10th-generation Intel Core i7, Turbo Boost up to 5.0GHz</p></li>
+</ul>
+</div></blockquote>
+<img alt="_images/mac_x86_1.png" src="_images/mac_x86_1.png" />
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>TimeStep</p></th>
+<th class="head"><p>audioflux</p></th>
+<th class="head"><p>torchaudio</p></th>
+<th class="head"><p>librosa</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>0.07605s</p></td>
+<td><p>0.06451s</p></td>
+<td><p>1.70139s</p></td>
+</tr>
+<tr class="row-odd"><td><p>5</p></td>
+<td><p>0.14946s</p></td>
+<td><p>0.08464s</p></td>
+<td><p>1.86964s</p></td>
+</tr>
+<tr class="row-even"><td><p>10</p></td>
+<td><p>0.16641s</p></td>
+<td><p>0.10762s</p></td>
+<td><p>2.00865s</p></td>
+</tr>
+<tr class="row-odd"><td><p>100</p></td>
+<td><p>0.46902s</p></td>
+<td><p>0.83551s</p></td>
+<td><p>3.28890s</p></td>
+</tr>
+<tr class="row-even"><td><p>500</p></td>
+<td><p>1.08860s</p></td>
+<td><p>5.05824s</p></td>
+<td><p>8.98265s</p></td>
+</tr>
+<tr class="row-odd"><td><p>1000</p></td>
+<td><p>2.64029s</p></td>
+<td><p>9.78269s</p></td>
+<td><p>18.24391s</p></td>
+</tr>
+<tr class="row-even"><td><p>2000</p></td>
+<td><p>5.40025s</p></td>
+<td><p>15.08991s</p></td>
+<td><p>33.68184s</p></td>
+</tr>
+<tr class="row-odd"><td><p>3000</p></td>
+<td><p>7.92596s</p></td>
+<td><p>24.84823s</p></td>
+<td><p>47.35941s</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="macos-m1">
+<h3>macOS - M1<a class="headerlink" href="#macos-m1" title="Link to this heading"></a></h3>
+<blockquote>
+<div><ul class="simple">
+<li><p>OS: 12.4 (21F79)</p></li>
+<li><p>CPU: Apple M1</p></li>
+</ul>
+</div></blockquote>
+<img alt="_images/mac_arm_1.png" src="_images/mac_arm_1.png" />
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>TimeStep</p></th>
+<th class="head"><p>audioflux</p></th>
+<th class="head"><p>torchaudio</p></th>
+<th class="head"><p>librosa</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>0.06110s</p></td>
+<td><p>0.06874s</p></td>
+<td><p>2.22518s</p></td>
+</tr>
+<tr class="row-odd"><td><p>5</p></td>
+<td><p>0.23444s</p></td>
+<td><p>0.07922s</p></td>
+<td><p>2.55907s</p></td>
+</tr>
+<tr class="row-even"><td><p>10</p></td>
+<td><p>0.20691s</p></td>
+<td><p>0.11090s</p></td>
+<td><p>2.71813s</p></td>
+</tr>
+<tr class="row-odd"><td><p>100</p></td>
+<td><p>0.68694s</p></td>
+<td><p>0.63625s</p></td>
+<td><p>4.74433s</p></td>
+</tr>
+<tr class="row-even"><td><p>500</p></td>
+<td><p>1.47420s</p></td>
+<td><p>3.37597s</p></td>
+<td><p>13.83887s</p></td>
+</tr>
+<tr class="row-odd"><td><p>1000</p></td>
+<td><p>3.00926s</p></td>
+<td><p>6.76275s</p></td>
+<td><p>25.24646s</p></td>
+</tr>
+<tr class="row-even"><td><p>2000</p></td>
+<td><p>5.99781s</p></td>
+<td><p>12.69573s</p></td>
+<td><p>47.84029s</p></td>
+</tr>
+<tr class="row-odd"><td><p>3000</p></td>
+<td><p>8.76306s</p></td>
+<td><p>19.03391s</p></td>
+<td><p>69.40428s</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="benchmark-script">
+<h3>Benchmark Script<a class="headerlink" href="#benchmark-script" title="Link to this heading"></a></h3>
+<p><a class="reference external" href="https://github.com/libAudioFlux/audioFlux/tree/master/benchmark">https://github.com/libAudioFlux/audioFlux/tree/master/benchmark</a></p>
+</section>
+</section>
+<section id="other-test">
+<h2>Other Test<a class="headerlink" href="#other-test" title="Link to this heading"></a></h2>
+<section id="server-performance">
+<h3>Server performance<a class="headerlink" href="#server-performance" title="Link to this heading"></a></h3>
+<p>server hardware:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="o">-</span> <span class="n">CPU</span><span class="p">:</span> <span class="n">AMD</span> <span class="n">Ryzen</span> <span class="n">Threadripper</span> <span class="mi">3970</span><span class="n">X</span> <span class="mi">32</span><span class="o">-</span><span class="n">Core</span> <span class="n">Processor</span>
+<span class="o">-</span> <span class="n">Memory</span><span class="p">:</span> <span class="mi">128</span><span class="n">GB</span>
+</pre></div>
+</div>
+<p>Each sample data is 128ms(sampling rate: 32000, data length: 4096).</p>
+<p>The total time spent on extracting features for 1000 sample data.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Lib</p></th>
+<th class="head"><p><a class="reference external" href="https://github.com/libAudioFlux/audioFlux">audioFlux</a></p></th>
+<th class="head"><p><a class="reference external" href="https://github.com/librosa/librosa">librosa</a></p></th>
+<th class="head"><p><a class="reference external" href="https://github.com/tyiannak/pyAudioAnalysis">pyAudioAnalysis</a></p></th>
+<th class="head"><p><a class="reference external" href="https://github.com/jameslyons/python_speech_features">python_speech_features</a></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Mel</p></td>
+<td><p>0.777s</p></td>
+<td><p>2.967s</p></td>
+<td><p>–</p></td>
+<td><p>–</p></td>
+</tr>
+<tr class="row-odd"><td><p>MFCC</p></td>
+<td><p>0.797s</p></td>
+<td><p>2.963s</p></td>
+<td><p>0.805s</p></td>
+<td><p>2.150s</p></td>
+</tr>
+<tr class="row-even"><td><p>CQT</p></td>
+<td><p>5.743s</p></td>
+<td><p>21.477s</p></td>
+<td><p>–</p></td>
+<td><p>–</p></td>
+</tr>
+<tr class="row-odd"><td><p>Chroma</p></td>
+<td><p>0.155s</p></td>
+<td><p>2.174s</p></td>
+<td><p>1.287s</p></td>
+<td><p>–</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="mobile-performance">
+<h3>Mobile performance<a class="headerlink" href="#mobile-performance" title="Link to this heading"></a></h3>
+<p>For 128ms audio data per frame(sampling rate: 32000, data length: 4096).</p>
+<p>The time spent on extracting features for 1 frame data.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Mobile</p></th>
+<th class="head"><p>iPhone 13 Pro</p></th>
+<th class="head"><p>iPhone X</p></th>
+<th class="head"><p>Honor V40</p></th>
+<th class="head"><p>OPPO Reno4 SE 5G</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Mel</p></td>
+<td><p>0.249ms</p></td>
+<td><p>0.359ms</p></td>
+<td><p>0.313ms</p></td>
+<td><p>0.891ms</p></td>
+</tr>
+<tr class="row-odd"><td><p>MFCC</p></td>
+<td><p>0.249ms</p></td>
+<td><p>0.361ms</p></td>
+<td><p>0.315ms</p></td>
+<td><p>1.116ms</p></td>
+</tr>
+<tr class="row-even"><td><p>CQT</p></td>
+<td><p>0.350ms</p></td>
+<td><p>0.609ms</p></td>
+<td><p>0.786ms</p></td>
+<td><p>1.779ms</p></td>
+</tr>
+<tr class="row-odd"><td><p>Chroma</p></td>
+<td><p>0.354ms</p></td>
+<td><p>0.615ms</p></td>
+<td><p>0.803ms</p></td>
+<td><p>1.775ms</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="comparison.html" class="btn btn-neutral float-left" title="Comparison" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="spectrogram.html" class="btn btn-neutral float-right" title="Spectrogram" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023, AudioFluxLib.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  
+<script>
+  DOCUMENTATION_OPTIONS.switcher_version_json_url = 'https://audioflux.top/_static/versions.json';
+</script>
+
+  <div class="rst-versions" data-toggle="rst-versions" role="note" aria-label="Versions">
+    <span class="rst-current-version" data-toggle="rst-current-version">
+      <span class="fa fa-book"> Read the Docs</span>
+    </span>
+    <div class="rst-other-versions">
+      <dl id="rst-version-dl">
+        <dt>Versions</dt>
+      </dl>
+    </div>
+  </div>
+<script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+    <!-- Theme Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PJ9LYQR6FG"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-PJ9LYQR6FG', {
+          'anonymize_ip': true,
+      });
+    </script> 
+
+</body>
+</html>

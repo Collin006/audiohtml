@@ -1,0 +1,6 @@
+﻿audioflux.utils.synth\_f0
+=========================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: synth_f0

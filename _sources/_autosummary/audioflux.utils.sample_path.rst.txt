@@ -1,0 +1,6 @@
+﻿audioflux.utils.sample\_path
+============================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: sample_path

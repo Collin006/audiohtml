@@ -1,0 +1,10 @@
+﻿audioflux.MelSpectrogram
+========================
+
+.. currentmodule:: audioflux
+
+.. autoclass:: MelSpectrogram
+
+   
+   
+   

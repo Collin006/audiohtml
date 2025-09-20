@@ -1,0 +1,23 @@
+﻿audioflux.type.WaveletContinueType
+==================================
+
+.. currentmodule:: audioflux.type
+
+.. autoclass:: WaveletContinueType
+
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+   
+      ~WaveletContinueType.MORSE
+      ~WaveletContinueType.MORLET
+      ~WaveletContinueType.BUMP
+      ~WaveletContinueType.PAUL
+      ~WaveletContinueType.DOG
+      ~WaveletContinueType.MEXICAN
+      ~WaveletContinueType.HERMIT
+      ~WaveletContinueType.RICKER
+   
+   

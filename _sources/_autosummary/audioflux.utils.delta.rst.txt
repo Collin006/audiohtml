@@ -1,0 +1,6 @@
+﻿audioflux.utils.delta
+=====================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: delta

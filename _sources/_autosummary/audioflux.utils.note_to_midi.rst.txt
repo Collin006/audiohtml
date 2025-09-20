@@ -1,0 +1,6 @@
+﻿audioflux.utils.note\_to\_midi
+==============================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: note_to_midi

@@ -1,0 +1,6 @@
+﻿audioflux.display.fill\_plot
+============================
+
+.. currentmodule:: audioflux.display
+
+.. autofunction:: fill_plot

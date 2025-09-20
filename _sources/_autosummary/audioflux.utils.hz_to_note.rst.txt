@@ -1,0 +1,6 @@
+﻿audioflux.utils.hz\_to\_note
+============================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: hz_to_note

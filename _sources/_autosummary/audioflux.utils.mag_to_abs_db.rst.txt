@@ -1,0 +1,6 @@
+﻿audioflux.utils.mag\_to\_abs\_db
+================================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: mag_to_abs_db

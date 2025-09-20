@@ -1,0 +1,10 @@
+﻿audioflux.BarkSpectrogram
+=========================
+
+.. currentmodule:: audioflux
+
+.. autoclass:: BarkSpectrogram
+
+   
+   
+   

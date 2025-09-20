@@ -1,0 +1,6 @@
+﻿audioflux.utils.stand\_scale
+============================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: stand_scale

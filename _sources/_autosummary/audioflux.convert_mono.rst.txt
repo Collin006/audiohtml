@@ -1,0 +1,6 @@
+﻿audioflux.convert\_mono
+=======================
+
+.. currentmodule:: audioflux
+
+.. autofunction:: convert_mono

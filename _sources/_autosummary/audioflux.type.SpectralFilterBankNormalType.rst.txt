@@ -1,0 +1,18 @@
+﻿audioflux.type.SpectralFilterBankNormalType
+===========================================
+
+.. currentmodule:: audioflux.type
+
+.. autoclass:: SpectralFilterBankNormalType
+
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+   
+      ~SpectralFilterBankNormalType.NONE
+      ~SpectralFilterBankNormalType.AREA
+      ~SpectralFilterBankNormalType.BAND_WIDTH
+   
+   

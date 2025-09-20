@@ -1,0 +1,6 @@
+﻿audioflux.utils.mean\_scale
+===========================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: mean_scale

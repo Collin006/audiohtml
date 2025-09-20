@@ -1,0 +1,6 @@
+﻿audioflux.display.fill\_spec
+============================
+
+.. currentmodule:: audioflux.display
+
+.. autofunction:: fill_spec

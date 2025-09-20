@@ -1,0 +1,6 @@
+﻿audioflux.chirp
+===============
+
+.. currentmodule:: audioflux
+
+.. autofunction:: chirp

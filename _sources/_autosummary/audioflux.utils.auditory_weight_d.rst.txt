@@ -1,0 +1,6 @@
+﻿audioflux.utils.auditory\_weight\_d
+===================================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: auditory_weight_d

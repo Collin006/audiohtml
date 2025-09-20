@@ -1,0 +1,6 @@
+﻿audioflux.utils.power\_to\_db
+=============================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: power_to_db

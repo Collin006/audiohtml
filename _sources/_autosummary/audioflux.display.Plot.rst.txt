@@ -1,0 +1,10 @@
+﻿audioflux.display.Plot
+======================
+
+.. currentmodule:: audioflux.display
+
+.. autoclass:: Plot
+
+   
+   
+   

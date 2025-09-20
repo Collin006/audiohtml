@@ -1,0 +1,26 @@
+﻿audioflux.type.SpectralFilterBankStyleType
+==========================================
+
+.. currentmodule:: audioflux.type
+
+.. autoclass:: SpectralFilterBankStyleType
+
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+   
+      ~SpectralFilterBankStyleType.SLANEY
+      ~SpectralFilterBankStyleType.ETSI
+      ~SpectralFilterBankStyleType.GAMMATONE
+      ~SpectralFilterBankStyleType.POINT
+      ~SpectralFilterBankStyleType.RECT
+      ~SpectralFilterBankStyleType.HANN
+      ~SpectralFilterBankStyleType.HAMM
+      ~SpectralFilterBankStyleType.BLACKMAN
+      ~SpectralFilterBankStyleType.BOHMAN
+      ~SpectralFilterBankStyleType.KAISER
+      ~SpectralFilterBankStyleType.GAUSS
+   
+   

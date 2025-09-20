@@ -1,0 +1,6 @@
+﻿audioflux.utils.center\_scale
+=============================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: center_scale

@@ -1,0 +1,6 @@
+﻿audioflux.utils.arctan\_scale
+=============================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: arctan_scale

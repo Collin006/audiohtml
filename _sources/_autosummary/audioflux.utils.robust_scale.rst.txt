@@ -1,0 +1,6 @@
+﻿audioflux.utils.robust\_scale
+=============================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: robust_scale

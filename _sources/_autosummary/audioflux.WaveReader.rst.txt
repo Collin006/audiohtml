@@ -1,0 +1,10 @@
+﻿audioflux.WaveReader
+====================
+
+.. currentmodule:: audioflux
+
+.. autoclass:: WaveReader
+
+   
+   
+   

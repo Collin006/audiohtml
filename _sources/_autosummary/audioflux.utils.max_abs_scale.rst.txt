@@ -1,0 +1,6 @@
+﻿audioflux.utils.max\_abs\_scale
+===============================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: max_abs_scale

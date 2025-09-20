@@ -1,0 +1,6 @@
+﻿audioflux.resample
+==================
+
+.. currentmodule:: audioflux
+
+.. autofunction:: resample

@@ -1,0 +1,6 @@
+﻿audioflux.utils.get\_phase
+==========================
+
+.. currentmodule:: audioflux.utils
+
+.. autofunction:: get_phase
